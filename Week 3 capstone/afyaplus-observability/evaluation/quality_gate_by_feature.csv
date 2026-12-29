@@ -1,0 +1,7 @@
+run_mode,model,feature,mean_rouge_l,mean_token_f1,mean_correctness,mean_groundedness,mean_overall,min_correctness,mean_rouge_l_gate,mean_token_f1_gate,mean_correctness_gate,mean_groundedness_gate,mean_overall_gate,min_correctness_gate,feature_gate
+live,gpt-4o-mini,symptom_triage,0.169,0.32,4.4,4.4,4.4,4.0,FAIL,PASS,PASS,PASS,PASS,PASS,FAIL
+live,gpt-4o-mini,medication_guidance,0.214,0.329,4.8,4.8,4.8,4.0,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+live,gpt-4o-mini,preventive_care,0.152,0.276,4.2,4.2,4.2,3.0,FAIL,FAIL,PASS,PASS,PASS,PASS,FAIL
+live,gpt-4o,symptom_triage,0.179,0.334,4.6,4.6,4.6,4.0,FAIL,PASS,PASS,PASS,PASS,PASS,FAIL
+live,gpt-4o,medication_guidance,0.234,0.34,4.8,4.8,4.8,4.0,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+live,gpt-4o,preventive_care,0.155,0.264,4.6,4.4,4.6,4.0,FAIL,FAIL,PASS,PASS,PASS,PASS,FAIL

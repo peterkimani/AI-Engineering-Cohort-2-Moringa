@@ -1,0 +1,78 @@
+{
+  "best_metric": 0.822555661201477,
+  "best_model_checkpoint": "afyaplus-llama-adapter/checkpoint-30",
+  "epoch": 3.0,
+  "eval_steps": 10,
+  "global_step": 30,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 1.0,
+      "grad_norm": 3.4365897178649902,
+      "learning_rate": 0.00015611870653623825,
+      "loss": 2.7548,
+      "step": 10
+    },
+    {
+      "epoch": 1.0,
+      "eval_loss": 1.5173044204711914,
+      "eval_runtime": 1.3319,
+      "eval_samples_per_second": 15.016,
+      "eval_steps_per_second": 3.754,
+      "step": 10
+    },
+    {
+      "epoch": 2.0,
+      "grad_norm": 0.8286580443382263,
+      "learning_rate": 5.3159155930021e-05,
+      "loss": 1.1442,
+      "step": 20
+    },
+    {
+      "epoch": 2.0,
+      "eval_loss": 0.8933967351913452,
+      "eval_runtime": 1.3457,
+      "eval_samples_per_second": 14.862,
+      "eval_steps_per_second": 3.715,
+      "step": 20
+    },
+    {
+      "epoch": 3.0,
+      "grad_norm": 0.8644694685935974,
+      "learning_rate": 0.0,
+      "loss": 0.8559,
+      "step": 30
+    },
+    {
+      "epoch": 3.0,
+      "eval_loss": 0.822555661201477,
+      "eval_runtime": 1.3494,
+      "eval_samples_per_second": 14.822,
+      "eval_steps_per_second": 3.705,
+      "step": 30
+    }
+  ],
+  "logging_steps": 10,
+  "max_steps": 30,
+  "num_input_tokens_seen": 0,
+  "num_train_epochs": 3,
+  "save_steps": 10,
+  "stateful_callbacks": {
+    "TrainerControl": {
+      "args": {
+        "should_epoch_stop": false,
+        "should_evaluate": false,
+        "should_log": false,
+        "should_save": true,
+        "should_training_stop": true
+      },
+      "attributes": {}
+    }
+  },
+  "total_flos": 5417330232852480.0,
+  "train_batch_size": 4,
+  "trial_name": null,
+  "trial_params": null
+}

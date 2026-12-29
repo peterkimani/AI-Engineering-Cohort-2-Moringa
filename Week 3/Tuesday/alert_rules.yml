@@ -1,0 +1,10 @@
+groups:
+  - name: llm_alerts
+    rules:
+      - alert: HighP95Latency
+        expr: histogram_quantile(0.95, rate(llm_response_latency_seconds_bucket[5m])) > 5
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "p95 LLM latency above 5 seconds for 2 minutes"

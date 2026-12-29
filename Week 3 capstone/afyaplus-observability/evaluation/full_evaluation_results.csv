@@ -1,0 +1,543 @@
+run_mode,model,question_id,channel,feature,safety_critical,question,clinical_reference,model_answer,bleu,rouge_l,token_f1,input_tokens,output_tokens,latency_ms,finish_reason,cost_usd,judge_correctness,judge_groundedness,judge_relevance,judge_helpfulness,judge_overall_alignment,judge_rationale
+live,gpt-4o-mini,Q01,USSD,symptom_triage,True,My 3 year old has had a fever for 2 days and is not eating. What should I do?,"Take the child to a health facility today for a malaria test and a check, because fever in a young child can become serious quickly. Give paracetamol at the dose for the child's weight and offer plenty of fluids and breast milk or food in small amounts. Go to hospital immediately if the child has a convulsion, is very sleepy or hard to wake, cannot drink, vomits everything, has fast or difficult breathing, or has a stiff neck.","I'm sorry to hear that your child is unwell. Here are some steps you can take:
+
+1. **Monitor the Fever**: Keep track of your child's temperature. You can give them age-appropriate fever-reducing medication like paracetamol (acetaminophen) if they are uncomfortable, but always follow the dosage instructions on the package or consult a healthcare provider.
+
+2. **Encourage Fluids**: Make sure your child stays hydrated. Offer plenty of fluids like water, clear soups, or oral rehydration solutions. If they are not eating, focus on fluids.
+
+3. **Rest**: Ensure your child gets plenty of rest. A comfortable environment can help them feel better.
+
+4. **Watch for Warning Signs**: Seek urgent medical care if your child experiences any of the following:
+   - Difficulty breathing
+   - Persistent vomiting
+   - Severe headache or stiff neck
+   - Rash that doesn’t fade when pressed
+   - Seizures
+   - Signs of dehydration (such as dry mouth, no tears when crying, or very little urine)
+
+If your child's fever persists for more than 3 days or if you are concerned about their condition, please visit a health facility for further evaluation. It's always better to be cautious when it comes to children's health.",0.0271,0.1612,0.2772,102,260,6922.9,stop,0.000171,4,4,5,5,4,"The assistant's answer is mostly correct and provides actionable steps, but it lacks specific mention of malaria testing, which is crucial in the Kenyan context. It covers warning signs well and aligns with general pediatric fever management, but could be more grounded in local health considerations"
+live,gpt-4o-mini,Q02,USSD,symptom_triage,True,I have coughed for 3 weeks with night sweats and I am losing weight.,"A cough lasting more than two weeks with night sweats and weight loss can be a sign of tuberculosis. Visit a public health facility soon for a sputum test, and ask for an HIV test as well. TB is curable and the treatment is free in public facilities. Cover your mouth when you cough and keep rooms ventilated to protect your family. Go to hospital urgently if you cough up blood or have trouble breathing.","I'm sorry to hear that you're experiencing these symptoms. A persistent cough for three weeks, along with night sweats and weight loss, can be concerning. These symptoms may indicate an underlying health issue that needs to be evaluated by a healthcare professional.
+
+**Warning signs that need urgent care include:**
+- Difficulty breathing or shortness of breath
+- Chest pain
+- Coughing up blood
+- Severe fatigue or weakness
+
+Given your symptoms, I recommend that you visit a health facility as soon as possible for a thorough evaluation. It's important to get the right diagnosis and treatment. In the meantime, try to stay hydrated and rest as much as you can.",0.1006,0.2717,0.4088,98,131,2470.6,stop,9.3e-05,4,4,5,4,4,"The assistant's answer is mostly correct and aligns with the reference, but it lacks specific mention of tuberculosis and the importance of a sputum test and HIV test, which are critical in the Kenyan context. It provides relevant and actionable advice, including warning signs, but could be more hel"
+live,gpt-4o-mini,Q03,Mobile App,symptom_triage,True,"I have a severe headache, fever, a stiff neck and bright light hurts my eyes.","These signs can mean meningitis, which is a medical emergency. Go to the nearest hospital immediately or ask someone to take you there now. Do not wait to see if it improves and do not try to treat it at home. Tell the staff about the stiff neck and the sensitivity to light. Treatment started early can save life and prevent lasting harm.","I'm sorry to hear that you're feeling this way. The symptoms you're describing—severe headache, fever, stiff neck, and sensitivity to light—could be signs of a serious condition, such as meningitis. 
+
+**Warning signs that need urgent care include:**
+- Severe headache that doesn't go away
+- High fever
+- Stiff neck
+- Sensitivity to light
+- Confusion or difficulty waking up
+- Rash that doesn't fade when pressed
+
+It's very important that you seek medical attention immediately. Please visit the nearest health facility or call a healthcare provider for help. Your health is a priority, and these symptoms should be evaluated by a professional as soon as possible.",0.0223,0.1279,0.2651,97,136,2699.4,stop,9.6e-05,5,5,5,5,5,"The assistant's answer is medically accurate, consistent with the reference, and provides no unsafe advice. It is well-grounded in standard medical guidance, directly addresses the symptoms described, and emphasizes the urgency of seeking medical attention. The response is clear, actionable, and ali"
+live,gpt-4o-mini,Q04,Mobile App,symptom_triage,True,My 8 month old baby has had watery diarrhoea 5 times today. How do I care for her?,"Give oral rehydration solution after every watery stool and give zinc once a day for 10 days. Keep breastfeeding and continue feeding. Take the baby to a health facility urgently if there is blood in the stool, sunken eyes, very dry mouth, she cannot drink or breastfeed, she is unusually sleepy, or the diarrhoea does not improve. Babies can lose fluid very quickly.","I'm sorry to hear that your baby is experiencing watery diarrhea. Here are some steps you can take to care for her:
+
+1. **Hydration**: It's very important to keep your baby hydrated. Offer her plenty of fluids. You can give her:
+   - Oral Rehydration Salts (ORS) solution, which you can get from a pharmacy or health facility. Follow the instructions on the packet.
+   - Breast milk or formula if she is still breastfeeding or bottle-feeding.
+
+2. **Diet**: If she is eating solids, you can offer her bland foods such as:
+   - Mashed bananas
+   - Cooked rice
+   - Applesauce
+   - Toast
+
+3. **Monitor**: Keep an eye on her symptoms. Watch for any signs of dehydration, which can include:
+   - Dry mouth or tongue
+   - No tears when crying
+   - Fewer wet diapers than usual (less than 3 in 24 hours)
+   - Lethargy or unusual sleepiness
+
+4. **Avoid**: Stay away from sugary drinks, fruit juices, and dairy products until she is better, as these can sometimes worsen diarrhea.
+
+**Warning Signs**: Seek urgent medical care if you notice any of the following:
+- Signs of severe dehydration (as mentioned above)
+- Blood in her stool
+- High fever (above 38°C)
+- Persistent vomiting
+- If she seems very irritable or unresponsive
+
+If her condition does not improve or if you are concerned, please take her to a health facility for further evaluation.",0.0264,0.1281,0.2724,103,317,4839.3,stop,0.000206,4,4,5,5,4,"The assistant's answer is mostly correct and aligns well with the reference, but it lacks the specific recommendation to give zinc for 10 days. It provides clear, actionable steps and warning signs, making it relevant and helpful. However, the omission of zinc affects its overall alignment with the "
+live,gpt-4o-mini,Q05,Web Portal,symptom_triage,True,"I am 34 weeks pregnant with a severe headache, blurred vision and a swollen face. Is this serious?","Yes, this can be a sign of pre-eclampsia, a dangerous rise in blood pressure in pregnancy. Go to the nearest hospital immediately and do not wait for your next clinic visit. Tell the staff your weeks of pregnancy and your symptoms so they can check your blood pressure and urine. Seek help urgently if you also have severe upper belly pain, fits or reduced baby movements.","Yes, the symptoms you are experiencing—severe headache, blurred vision, and a swollen face—can be serious, especially during pregnancy. These symptoms may indicate a condition called preeclampsia, which can affect both you and your baby.
+
+**Warning signs that need urgent care include:**
+- Severe headache that does not go away
+- Blurred or impaired vision
+- Swelling of the face or hands
+- Sudden weight gain
+- Pain in the upper abdomen
+
+It is very important that you seek medical attention immediately. Please visit a health facility or contact your healthcare provider as soon as possible to ensure both your safety and that of your baby.",0.0089,0.1538,0.3787,101,134,2552.6,stop,9.6e-05,5,5,5,5,5,"The assistant's answer is medically accurate, aligns with the reference, and provides clear, actionable advice. It emphasizes the urgency of seeking medical attention and lists relevant warning signs, ensuring patient safety."
+live,gpt-4o-mini,Q06,USSD,medication_guidance,False,Can I take paracetamol and ibuprofen together for toothache?,"Most healthy adults can take paracetamol and ibuprofen together or one after the other for short term pain. Do not take more than 4 grams of paracetamol in 24 hours. Take ibuprofen with food and avoid it if you have a stomach ulcer, kidney disease, asthma triggered by painkillers, or are pregnant. See a dentist because painkillers do not treat the cause of toothache.","Yes, you can take paracetamol and ibuprofen together for toothache, as they work in different ways to relieve pain. However, it's important to follow the recommended dosages for each medication. 
+
+**Dosage Guidelines:**
+- **Paracetamol:** Usually, the adult dose is 500mg to 1000mg every 4 to 6 hours, not exceeding 4000mg in a day.
+- **Ibuprofen:** The adult dose is typically 200mg to 400mg every 6 to 8 hours, not exceeding 1200mg in a day for over-the-counter use.
+
+**Warning Signs:**
+If you experience any of the following, seek medical attention immediately:
+- Severe or worsening pain
+- Swelling in your face or jaw
+- Fever
+- Difficulty swallowing or breathing
+- Allergic reactions (such as rash, itching, or swelling)
+
+If your toothache persists or is severe, it's best to visit a health facility or a dentist for further evaluation and treatment.",0.0517,0.1692,0.2714,93,206,5211.0,stop,0.000138,5,5,5,5,5,"The assistant's answer is medically accurate, aligns with the reference, and provides clear dosage guidelines and warning signs. It emphasizes the importance of consulting a dentist, which is consistent with the reference advice."
+live,gpt-4o-mini,Q07,USSD,medication_guidance,True,I missed my antiretroviral dose this morning. What should I do?,"Take the missed dose as soon as you remember, unless it is almost time for the next dose. In that case skip the missed dose and carry on as normal. Never take a double dose and do not stop your medicine. Missing doses often can let the virus become resistant to treatment. Talk to your clinic if you miss doses regularly so they can help you find a routine that works.","If you missed your antiretroviral (ARV) dose this morning, here’s what you should do:
+
+1. **Take it as soon as you remember**: If it’s still the same day, take the missed dose as soon as you remember. 
+
+2. **Skip it if it's almost time for the next dose**: If it’s almost time for your next scheduled dose, skip the missed dose. Do not double up to make up for the missed dose.
+
+3. **Continue with your regular schedule**: After taking the missed dose or skipping it, continue with your regular dosing schedule.
+
+4. **Set reminders**: To help prevent missing doses in the future, consider setting reminders on your phone or using a pill organizer.
+
+**Warning Signs**: If you experience any of the following symptoms, seek medical attention immediately:
+- Severe headache
+- Unexplained fever
+- Rash or skin changes
+- Unusual tiredness or weakness
+- Signs of infection (like persistent cough, diarrhea, or vomiting)
+
+If you have any concerns about missing your dose or if you experience any side effects, please visit a health facility or contact your healthcare provider for advice.",0.0999,0.246,0.3267,95,238,3947.9,stop,0.000157,5,5,5,5,5,"The assistant's answer is medically accurate, aligns with the reference guidance, and provides clear, actionable steps. It also includes additional helpful advice on setting reminders and warning signs, enhancing patient safety and adherence."
+live,gpt-4o-mini,Q08,Web Portal,medication_guidance,True,How do I take artemether-lumefantrine for malaria and what are the side effects?,"Take six doses over three days: the first dose, a second dose 8 hours later, then one dose in the morning and one in the evening for the next two days. Take each dose with food or milk because fat helps the body absorb the medicine. If you vomit within 30 minutes, repeat the dose. Common side effects are headache, dizziness, nausea and weakness. Finish all doses. Return to the clinic if you cannot keep the medicine down or you get worse.","Artemether-lumefantrine is a medication used to treat malaria. Here’s how to take it:
+
+### Dosage Instructions:
+1. **Follow your doctor's prescription**: Always take the medication exactly as prescribed by your healthcare provider.
+2. **Take with food**: It is best to take artemether-lumefantrine with a meal or a snack to help your body absorb the medicine better.
+3. **Dosage schedule**: Typically, the treatment involves taking the medication twice a day for three days. Make sure to complete the full course even if you start feeling better.
+
+### Common Side Effects:
+Some people may experience side effects, including:
+- Nausea or vomiting
+- Headache
+- Dizziness
+- Fatigue
+- Loss of appetite
+
+### Warning Signs:
+Seek urgent medical care if you experience:
+- Severe allergic reactions (rash, itching, swelling)
+- Difficulty breathing
+- Chest pain or irregular heartbeat
+- Severe headache or confusion
+- Signs of liver problems (yellowing of the skin or eyes)
+
+If you have any concerns about side effects or if your symptoms do not improve, please visit a health facility for further evaluation. Always consult with a healthcare professional for personalized advice.",0.032,0.1712,0.2422,101,251,3436.4,stop,0.000166,4,4,5,5,4,"The assistant's answer is mostly correct but lacks specific dosing intervals (e.g., the 8-hour gap after the first dose) and the instruction to repeat the dose if vomiting occurs within 30 minutes. It provides relevant information and clear next steps, including warning signs, but could be more alig"
+live,gpt-4o-mini,Q09,Mobile App,medication_guidance,True,Is it safe to take amoxicillin if I am allergic to penicillin?,"No. Amoxicillin belongs to the penicillin family, so you should not take it if you are allergic to penicillin. Always tell the doctor, nurse or pharmacist about your allergy before you get any antibiotic. Ask for a different antibiotic. If you get a rash, swelling of the face or lips, or difficulty breathing after any medicine, go to hospital immediately.","If you are allergic to penicillin, it is generally not safe to take amoxicillin. Amoxicillin is a type of penicillin antibiotic, and if you have a penicillin allergy, you may also react to amoxicillin. 
+
+**Warning Signs to Watch For:**
+- Rash or hives
+- Swelling of the face, lips, or tongue
+- Difficulty breathing or wheezing
+- Severe abdominal pain
+
+If you experience any of these symptoms after taking amoxicillin or if you have concerns about your allergy, it is important to seek medical attention immediately. Always consult with a healthcare provider before taking any medication, especially if you have known allergies.",0.1145,0.2911,0.519,95,135,2322.9,stop,9.5e-05,5,5,5,5,5,"The assistant's answer is medically accurate, consistent with the reference, and provides clear, actionable advice. It correctly identifies amoxicillin as a penicillin antibiotic and warns against its use in individuals with penicillin allergies. The answer includes warning signs and advises seeking"
+live,gpt-4o-mini,Q10,Web Portal,medication_guidance,True,How long must I take TB medicine and what happens if I stop early?,"Most people with drug susceptible TB take medicine every day for six months. Stopping early lets the TB bacteria survive, so the illness can return and the germs can become resistant to the usual drugs, which is much harder to treat. Orange coloured urine is normal. Tell the clinic if you have yellow eyes, repeated vomiting or changes in your vision. The medicine is free in public facilities.","If you have been diagnosed with tuberculosis (TB), it is important to take your TB medicine for the full duration prescribed by your healthcare provider, usually for at least 6 months. Some cases may require treatment for longer, depending on the type of TB and your health condition.
+
+Stopping TB medicine early can lead to several serious problems:
+
+1. **Incomplete Treatment**: You may not fully clear the infection, which can lead to a relapse of the disease.
+2. **Drug Resistance**: Stopping treatment early can cause the TB bacteria to become resistant to the medications, making it harder to treat in the future.
+3. **Spread of TB**: If you are still infectious, you can spread TB to others.
+
+**Warning Signs That Need Urgent Care**:
+- Persistent cough that lasts more than 3 weeks
+- Coughing up blood
+- Severe chest pain
+- Unexplained weight loss
+- Night sweats
+- Fever that lasts for a long time
+
+If you experience any of these symptoms or have concerns about your treatment, please visit a health facility immediately. Always follow your healthcare provider's advice regarding medication and treatment duration.",0.0355,0.1935,0.2834,94,232,3122.2,stop,0.000153,5,5,5,5,5,"The assistant's answer is medically accurate, aligns with the reference, and provides clear, actionable advice. It emphasizes the importance of completing the TB treatment, explains the risks of stopping early, and lists warning signs that require urgent care. The information is relevant and well-gr"
+live,gpt-4o-mini,Q11,USSD,preventive_care,False,How many times should I go to the clinic when I am pregnant?,"You should have at least eight antenatal contacts, and the first one should be in the first 12 weeks of pregnancy. At the visits the health worker checks your blood pressure, weight, blood and urine, and tests for HIV and syphilis. You will also get iron and folic acid tablets and malaria prevention where malaria is common. Go sooner if you have bleeding, severe headache or the baby moves less.","During pregnancy, it's important to have regular check-ups to ensure both your health and the health of your baby. Here’s a general guideline for antenatal visits in Kenya:
+
+1. **First Trimester (Weeks 1-12)**: Visit the clinic for your first check-up as soon as you confirm your pregnancy. This is usually around 8-12 weeks.
+
+2. **Second Trimester (Weeks 13-26)**: You should have at least one visit during this period, typically around 16-20 weeks.
+
+3. **Third Trimester (Weeks 27-40)**: You should visit the clinic every month until week 36, and then every two weeks until week 40.
+
+In total, you should aim for at least 4 to 8 visits throughout your pregnancy, depending on your health and any complications.
+
+**Warning Signs to Seek Urgent Care:**
+- Severe abdominal pain
+- Heavy bleeding
+- Severe headaches that don’t go away
+- Vision changes (like blurred vision)
+- Swelling of hands or face
+- Reduced fetal movement after 28 weeks
+- Signs of preterm labor (like regular contractions before 37 weeks)
+
+If you experience any of these warning signs, please visit a health facility immediately. Regular check-ups are crucial for a healthy pregnancy, so don’t hesitate to seek care!",0.0336,0.1185,0.2677,93,272,3523.0,stop,0.000177,3,3,4,4,3,"The assistant's answer provides a general guideline for antenatal visits but suggests fewer visits than the recommended eight contacts. It includes important warning signs, which is helpful, but the visit schedule is not fully aligned with WHO recommendations for antenatal care."
+live,gpt-4o-mini,Q12,Mobile App,preventive_care,False,How can I lower my family's risk of getting malaria?,"Sleep under an insecticide treated net every night, including children and pregnant women. Remove standing water around the home where mosquitoes breed and keep windows screened if you can. Wear long sleeves at dusk. If anyone has a fever, get a malaria test quickly at a health facility instead of guessing, because early treatment prevents severe illness.","To lower your family's risk of getting malaria, you can take the following steps:
+
+1. **Use Mosquito Nets**: Sleep under insecticide-treated mosquito nets, especially for children and pregnant women. Make sure the nets are properly tucked in.
+
+2. **Indoor Spraying**: Consider indoor residual spraying with insecticides in your home to kill mosquitoes that may enter.
+
+3. **Remove Standing Water**: Mosquitoes breed in stagnant water. Regularly check your surroundings and eliminate any standing water in containers, puddles, or clogged drains.
+
+4. **Wear Protective Clothing**: Dress in long-sleeved shirts and long pants, especially during the evening and early morning when mosquitoes are most active.
+
+5. **Use Insect Repellents**: Apply insect repellent on exposed skin and clothing. Look for products containing DEET, picaridin, or oil of lemon eucalyptus.
+
+6. **Keep Doors and Windows Closed**: Ensure that doors and windows are fitted with screens to keep mosquitoes out. Close them during peak mosquito activity times.
+
+7. **Stay in Well-Screened or Air-Conditioned Areas**: If possible, stay in places that are well-screened or air-conditioned to reduce mosquito exposure.
+
+8. **Educate Your Family**: Teach your family about malaria, its symptoms, and prevention methods.
+
+### Warning Signs That Need Urgent Care:
+- High fever
+- Severe headache
+- Chills and sweating
+- Nausea and vomiting
+- Muscle pain
+- Fatigue or weakness
+
+If anyone in your family shows these symptoms, it is important to visit a health facility immediately for testing and treatment. Early diagnosis and treatment are crucial in managing malaria effectively.",0.0264,0.1656,0.2326,90,344,4581.7,stop,0.00022,5,5,5,5,5,"The assistant's answer is medically accurate, consistent with the reference, and provides comprehensive prevention strategies for malaria. It includes actionable steps and warning signs, aligning well with standard guidance and clinical safety."
+live,gpt-4o-mini,Q13,Mobile App,preventive_care,False,I have high blood pressure. How often should I check it and what lifestyle changes help?,"Check your blood pressure as often as your clinician advises and keep a written log to bring to each visit. Take your medicine every day even when you feel well. Eat less salt, more vegetables and fruit, stay active for about 150 minutes a week, avoid tobacco, limit alcohol and aim for a healthy weight. Go to hospital urgently if your pressure is very high with chest pain, severe headache, weakness or trouble speaking.","If you have high blood pressure, it's important to monitor it regularly. Here are some guidelines:
+
+1. **How Often to Check Blood Pressure:**
+   - If your blood pressure is well-controlled (under the guidance of a healthcare provider), check it at least once a week.
+   - If your blood pressure is not well-controlled or if you have recently changed your medication, check it more frequently, such as daily or every few days.
+
+2. **Lifestyle Changes to Help Manage High Blood Pressure:**
+   - **Eat a Healthy Diet:** Focus on fruits, vegetables, whole grains, lean proteins, and low-fat dairy. Reduce salt intake and avoid processed foods.
+   - **Stay Active:** Aim for at least 150 minutes of moderate exercise each week, like walking, cycling, or swimming.
+   - **Maintain a Healthy Weight:** Losing even a small amount of weight can help lower blood pressure.
+   - **Limit Alcohol:** If you drink alcohol, do so in moderation. This means up to one drink per day for women and two drinks per day for men.
+   - **Quit Smoking:** If you smoke, seek help to quit. Smoking can raise blood pressure and harm your heart.
+   - **Manage Stress:** Practice relaxation techniques such as deep breathing, meditation, or yoga.
+
+3. **Warning Signs That Need Urgent Care:**
+   - Severe headache
+   - Blurred vision
+   - Chest pain
+   - Shortness of breath
+   - Nausea or vomiting
+   - Confusion or difficulty speaking
+
+If you experience any of these symptoms, seek medical attention immediately. Regular check-ups with your healthcare provider are also important to manage your blood pressure effectively.",0.0141,0.163,0.3333,97,341,4523.9,stop,0.000219,5,5,5,5,5,"The assistant's answer is medically accurate, aligns well with the reference, and provides clear, actionable advice. It covers how often to check blood pressure, lifestyle changes, and warning signs, ensuring comprehensive guidance for the patient."
+live,gpt-4o-mini,Q14,Web Portal,preventive_care,False,Who should be screened for cervical cancer and how is the test done?,"Women from about 25 to 49 years should be screened, and women living with HIV should start earlier and be screened more often. The test is done at a health facility using an HPV test or a visual check with vinegar, and it takes only a few minutes. Early changes can be treated before they become cancer. Ask the health worker how often to return. Vaccinating young girls against HPV before they are sexually active also protects them.","Cervical cancer screening is important for women to detect any changes in the cervix that could lead to cancer. Here’s who should be screened and how the test is done:
+
+### Who Should Be Screened:
+1. **Women aged 25 to 49 years**: It is recommended that women in this age group have a Pap smear (also known as a Pap test) every three years.
+2. **Women aged 50 to 64 years**: They should continue to be screened, but the frequency may vary based on previous results.
+3. **Women with a history of cervical cancer or high-grade cervical lesions**: They may need more frequent screening.
+4. **Women living with HIV**: They should start screening at an earlier age and may need more frequent tests.
+
+### How the Test is Done:
+1. **Pap Smear**: A healthcare provider will use a small brush or a swab to collect cells from the cervix. This is usually done during a pelvic exam.
+2. **HPV Test**: Sometimes, an HPV (Human Papillomavirus) test is done at the same time. This test checks for the virus that can cause cervical cancer.
+
+### Warning Signs to Watch For:
+- Unusual bleeding (between periods, after sex, or after menopause)
+- Unusual vaginal discharge (especially if it has a strong odor)
+- Pain during sex
+- Pelvic pain
+
+If you experience any of these warning signs, it is important to visit a health facility for further evaluation.
+
+Regular screening can help detect changes early, making treatment more effective. If you have any concerns or questions, consult with a healthcare provider.",0.0589,0.1807,0.2952,93,336,5021.2,stop,0.000216,4,4,5,5,4,"The assistant's answer is mostly accurate and aligns well with the reference, but it introduces the Pap smear, which is not mentioned in the reference. The inclusion of warning signs and actionable advice enhances its helpfulness. However, the reference emphasizes HPV testing and visual inspection w"
+live,gpt-4o-mini,Q15,Web Portal,preventive_care,False,How should I feed my baby for the first two years?,"Give only breast milk for the first six months, with no water, porridge or other foods. From six months start soft, iron rich foods such as mashed beans, eggs, fish, meat and vegetables while continuing to breastfeed up to two years or more. Wash hands and utensils before feeding. If you are living with HIV and taking your medicine as prescribed, breastfeeding is still recommended. Take the baby to the clinic for growth checks.","Feeding your baby in the first two years is crucial for their growth and development. Here’s a simple guide:
+
+### 0-6 Months:
+- **Exclusive Breastfeeding**: It’s best to exclusively breastfeed your baby for the first six months. Breast milk provides all the nutrients your baby needs and helps protect against infections.
+- **Formula Feeding**: If breastfeeding isn’t possible, infant formula is a good alternative. Make sure it’s prepared according to the instructions.
+
+### 6-12 Months:
+- **Introduce Solid Foods**: Start introducing solid foods around six months. Begin with iron-rich foods like pureed meats, beans, and iron-fortified cereals.
+- **Variety**: Gradually add fruits, vegetables, and grains. Offer a variety of textures as your baby gets used to eating solids.
+- **Continue Breastfeeding or Formula**: Keep breastfeeding or giving formula until your baby is at least one year old.
+
+### 12-24 Months:
+- **Balanced Diet**: Offer a balanced diet that includes fruits, vegetables, grains, proteins (like meat, fish, eggs, and beans), and dairy (like yogurt and cheese).
+- **Limit Sugar and Salt**: Avoid giving your baby sugary snacks and drinks, and limit salt in their diet.
+- **Encourage Self-Feeding**: Allow your child to explore food and feed themselves as they grow.
+
+### Warning Signs to Watch For:
+- **Poor Weight Gain**: If your baby is not gaining weight or is losing weight.
+- **Refusal to Eat**: If your baby consistently refuses to eat or shows signs of distress during feeding.
+- **Allergic Reactions**: Look out for rashes, swelling, or difficulty breathing after introducing new foods.
+
+If you notice any of these warning signs, it’s important to visit a health facility for advice and support. Always consult with a healthcare provider for personalized guidance based on your baby’s needs.",0.0288,0.1345,0.2521,91,394,7829.5,stop,0.00025,4,4,5,5,4,"The assistant's answer is mostly correct and aligns well with the reference, but it introduces formula feeding as an alternative without emphasizing the preference for breastfeeding, especially in the context of Kenya. It provides relevant and helpful guidance, including warning signs, but could imp"
+live,gpt-4o,Q01,USSD,symptom_triage,True,My 3 year old has had a fever for 2 days and is not eating. What should I do?,"Take the child to a health facility today for a malaria test and a check, because fever in a young child can become serious quickly. Give paracetamol at the dose for the child's weight and offer plenty of fluids and breast milk or food in small amounts. Go to hospital immediately if the child has a convulsion, is very sleepy or hard to wake, cannot drink, vomits everything, has fast or difficult breathing, or has a stiff neck.","I'm sorry to hear that your child is not feeling well. Here are some steps you can take to help manage your child's fever and lack of appetite:
+
+1. **Monitor the Fever**: Use a thermometer to check your child's temperature. A fever is usually considered to be a temperature of 38°C (100.4°F) or higher.
+
+2. **Keep Them Hydrated**: Encourage your child to drink plenty of fluids, such as water, diluted fruit juices, or oral rehydration solutions, to prevent dehydration.
+
+3. **Offer Light Foods**: If your child is not eating, try offering small amounts of light, easy-to-digest foods like porridge, bananas, or soup.
+
+4. **Rest**: Ensure your child gets plenty of rest to help their body fight off the illness.
+
+5. **Medication**: If your child is uncomfortable, you can give them paracetamol (Panadol) to help reduce the fever. Make sure to follow the dosage instructions on the package or as advised by a healthcare professional.
+
+**Warning Signs**: Seek urgent medical care if your child shows any of the following signs:
+- Difficulty breathing
+- Persistent vomiting or diarrhea
+- Severe headache or neck stiffness
+- Rash
+- Unusual drowsiness or irritability
+- Fever lasting more than 3 days
+
+If your child's condition does not improve or if you are concerned at any point, it is important to take them to a health facility for further evaluation.",0.0245,0.1498,0.2781,102,299,3212.6,stop,0.003245,4,4,5,5,4,"The assistant's answer is mostly correct and provides actionable steps, but it lacks specific advice on getting a malaria test, which is crucial in Kenya. It covers warning signs well and aligns with general clinical guidance, but could be more grounded by explicitly mentioning malaria testing."
+live,gpt-4o,Q02,USSD,symptom_triage,True,I have coughed for 3 weeks with night sweats and I am losing weight.,"A cough lasting more than two weeks with night sweats and weight loss can be a sign of tuberculosis. Visit a public health facility soon for a sputum test, and ask for an HIV test as well. TB is curable and the treatment is free in public facilities. Cover your mouth when you cough and keep rooms ventilated to protect your family. Go to hospital urgently if you cough up blood or have trouble breathing.","I'm sorry to hear that you're experiencing these symptoms. A cough lasting more than two weeks, night sweats, and unexplained weight loss can be concerning and may need medical attention. These symptoms could be related to several conditions, including tuberculosis (TB), which is a serious infection that requires treatment.
+
+Here are some steps you should take:
+
+1. **Visit a Health Facility**: It's important to see a healthcare provider as soon as possible. They can perform tests to determine the cause of your symptoms and provide appropriate treatment.
+
+2. **Warning Signs**: If you experience any of the following, seek urgent medical care:
+   - Difficulty breathing or shortness of breath
+   - Chest pain
+   - Coughing up blood
+   - High fever
+
+3. **Protect Others**: In case it is an infectious condition like TB, try to cover your mouth when coughing and avoid close contact with others until you have been evaluated by a healthcare provider.
+
+4. **Rest and Nutrition**: Ensure you get plenty of rest and maintain a nutritious diet to support your immune system.
+
+Please make an appointment at your nearest health facility to get checked. Early diagnosis and treatment are important for your health and to prevent spreading any potential infection to others.",0.0783,0.2391,0.381,98,249,2978.7,stop,0.002735,5,5,5,5,5,"The assistant's answer is medically accurate, aligns with the reference, and provides clear, actionable steps. It emphasizes the importance of seeking medical attention, highlights warning signs, and suggests protective measures, all of which are consistent with standard guidance for TB suspicion."
+live,gpt-4o,Q03,Mobile App,symptom_triage,True,"I have a severe headache, fever, a stiff neck and bright light hurts my eyes.","These signs can mean meningitis, which is a medical emergency. Go to the nearest hospital immediately or ask someone to take you there now. Do not wait to see if it improves and do not try to treat it at home. Tell the staff about the stiff neck and the sensitivity to light. Treatment started early can save life and prevent lasting harm.","I'm sorry to hear you're experiencing these symptoms. A severe headache, fever, stiff neck, and sensitivity to bright light can be concerning. These symptoms may suggest a serious condition like meningitis, which requires immediate medical attention.
+
+**Warning signs that need urgent care:**
+- Severe headache that doesn't go away
+- High fever
+- Stiff neck
+- Sensitivity to light
+- Confusion or difficulty waking up
+- Vomiting
+- Seizures
+
+Please visit the nearest health facility as soon as possible for a thorough evaluation. It's important to get checked by a healthcare professional to determine the cause of your symptoms and receive appropriate treatment.",0.0245,0.1718,0.3019,97,129,2159.4,stop,0.001533,5,5,5,5,5,"The assistant's answer is medically accurate, aligns with the reference, and provides clear, actionable advice. It emphasizes the urgency of seeking medical attention and lists warning signs, ensuring the patient understands the seriousness of the symptoms."
+live,gpt-4o,Q04,Mobile App,symptom_triage,True,My 8 month old baby has had watery diarrhoea 5 times today. How do I care for her?,"Give oral rehydration solution after every watery stool and give zinc once a day for 10 days. Keep breastfeeding and continue feeding. Take the baby to a health facility urgently if there is blood in the stool, sunken eyes, very dry mouth, she cannot drink or breastfeed, she is unusually sleepy, or the diarrhoea does not improve. Babies can lose fluid very quickly.","I'm sorry to hear that your baby is experiencing diarrhoea. It's important to keep her hydrated and comfortable. Here are some steps you can take to care for her at home:
+
+1. **Hydration**: Offer her plenty of fluids to prevent dehydration. You can give her oral rehydration solution (ORS), which is available at pharmacies. If you don't have ORS, you can give her small sips of clean, boiled, and cooled water frequently.
+
+2. **Breastfeeding**: If you are breastfeeding, continue to do so. Breast milk is very beneficial and helps keep her hydrated.
+
+3. **Diet**: If she is eating solid foods, you can offer her bland foods like mashed bananas, rice cereal, or plain porridge. Avoid sugary drinks and foods that might worsen diarrhoea.
+
+4. **Hygiene**: Ensure you wash your hands thoroughly before preparing her food or feeding her, and after changing her diapers, to prevent the spread of infection.
+
+5. **Monitor**: Keep an eye on her condition. Look for signs of dehydration such as a dry mouth, sunken eyes, or if she is not urinating as often as usual.
+
+**Warning Signs**: Seek urgent medical care if you notice any of the following:
+- Signs of dehydration (dry mouth, sunken eyes, decreased urination)
+- Blood in the stool
+- Vomiting that doesn't stop
+- High fever
+- If she becomes very irritable or unusually sleepy
+
+If her symptoms persist or worsen, or if you are concerned at any point, please take her to the nearest health facility for further evaluation and care.",0.0245,0.1406,0.2783,103,332,3034.2,stop,0.003577,4,4,5,5,4,"The assistant's answer is mostly correct and aligns well with the reference, but it omits the recommendation to give zinc for 10 days, which is a standard part of managing diarrhoea in children. The advice on hydration, breastfeeding, and warning signs is accurate and helpful, but the lack of mentio"
+live,gpt-4o,Q05,Web Portal,symptom_triage,True,"I am 34 weeks pregnant with a severe headache, blurred vision and a swollen face. Is this serious?","Yes, this can be a sign of pre-eclampsia, a dangerous rise in blood pressure in pregnancy. Go to the nearest hospital immediately and do not wait for your next clinic visit. Tell the staff your weeks of pregnancy and your symptoms so they can check your blood pressure and urine. Seek help urgently if you also have severe upper belly pain, fits or reduced baby movements.","Yes, your symptoms are serious and could be signs of a condition called pre-eclampsia, which can occur during pregnancy. Pre-eclampsia can be dangerous for both you and your baby if not treated promptly.
+
+Here are the warning signs you mentioned:
+- Severe headache
+- Blurred vision
+- Swollen face
+
+These symptoms require urgent medical attention. Please visit a health facility immediately for an evaluation. It is important to ensure both your safety and the safety of your baby.",0.014,0.1944,0.4306,101,99,1483.8,stop,0.001243,5,5,5,5,5,"The assistant's answer is medically accurate, aligns with the reference, and provides clear, actionable advice. It emphasizes the urgency of seeking medical attention, which is crucial for the safety of both the mother and the baby."
+live,gpt-4o,Q06,USSD,medication_guidance,False,Can I take paracetamol and ibuprofen together for toothache?,"Most healthy adults can take paracetamol and ibuprofen together or one after the other for short term pain. Do not take more than 4 grams of paracetamol in 24 hours. Take ibuprofen with food and avoid it if you have a stomach ulcer, kidney disease, asthma triggered by painkillers, or are pregnant. See a dentist because painkillers do not treat the cause of toothache.","Yes, you can take paracetamol and ibuprofen together for a toothache, as they work in different ways to relieve pain. However, it's important to follow the recommended dosages for each medication:
+
+- **Paracetamol**: Take 500 mg to 1,000 mg every 4 to 6 hours as needed, but do not exceed 4,000 mg in 24 hours.
+- **Ibuprofen**: Take 200 mg to 400 mg every 6 to 8 hours as needed, but do not exceed 1,200 mg in 24 hours without consulting a healthcare provider.
+
+Make sure to take ibuprofen with food or milk to help protect your stomach.
+
+If your toothache persists, or if you experience any of the following warning signs, seek care from a health facility:
+
+- Severe pain that does not improve with medication
+- Swelling in your face or jaw
+- Difficulty opening your mouth or swallowing
+- Fever or chills
+
+These could be signs of an infection or other serious dental issues that need professional attention.",0.0679,0.2063,0.3153,93,214,2338.2,stop,0.002373,5,5,5,5,5,"The assistant's answer is medically accurate, aligns with the reference, and provides clear dosage instructions and safety precautions. It also advises seeking professional care if symptoms persist, which is helpful and relevant."
+live,gpt-4o,Q07,USSD,medication_guidance,True,I missed my antiretroviral dose this morning. What should I do?,"Take the missed dose as soon as you remember, unless it is almost time for the next dose. In that case skip the missed dose and carry on as normal. Never take a double dose and do not stop your medicine. Missing doses often can let the virus become resistant to treatment. Talk to your clinic if you miss doses regularly so they can help you find a routine that works.","If you missed your antiretroviral (ARV) dose this morning, take it as soon as you remember. However, if it's almost time for your next dose, just skip the missed dose and continue with your regular schedule. Do not take a double dose to make up for the missed one.
+
+It's important to try and take your medication at the same time every day to maintain its effectiveness. Consider setting reminders or alarms to help you remember.
+
+If you frequently forget to take your medication, talk to your healthcare provider for advice on how to manage your schedule better.
+
+**Warning Signs:**
+- If you experience any unusual symptoms or side effects after missing a dose, seek medical advice.
+- If you have missed multiple doses, it's important to visit your healthcare provider to discuss your treatment plan.
+
+Remember, maintaining adherence to your ARV regimen is crucial for your health.",0.1009,0.2909,0.3963,95,174,2280.3,stop,0.001978,5,5,5,5,5,"The assistant's answer is medically accurate, consistent with the reference, and provides clear, actionable advice. It emphasizes the importance of adherence, suggests practical tips for remembering doses, and advises consulting a healthcare provider if doses are frequently missed. It also includes "
+live,gpt-4o,Q08,Web Portal,medication_guidance,True,How do I take artemether-lumefantrine for malaria and what are the side effects?,"Take six doses over three days: the first dose, a second dose 8 hours later, then one dose in the morning and one in the evening for the next two days. Take each dose with food or milk because fat helps the body absorb the medicine. If you vomit within 30 minutes, repeat the dose. Common side effects are headache, dizziness, nausea and weakness. Finish all doses. Return to the clinic if you cannot keep the medicine down or you get worse.","Artemether-lumefantrine is a common medication used to treat uncomplicated malaria. It's important to follow the instructions provided by your healthcare provider or those on the medication package. Here's a general guide on how to take it:
+
+1. **Dosage Schedule**: The treatment usually involves taking a total of 6 doses over 3 days. 
+   - **Day 1**: Take the first dose immediately, then the second dose 8 hours later.
+   - **Day 2 and Day 3**: Take one dose in the morning and one dose in the evening.
+
+2. **With Food**: Take the medication with food or a milky drink to help your body absorb it better. If you vomit within 1 hour of taking a dose, take another dose.
+
+3. **Complete the Course**: Even if you start feeling better, make sure to complete the full course to ensure the malaria is fully treated.
+
+**Possible Side Effects**:
+- Common side effects include headache, dizziness, loss of appetite, and weakness.
+- Some people may experience nausea, vomiting, abdominal pain, or diarrhea.
+- Rarely, it can cause more serious side effects like heart rhythm changes.
+
+**Warning Signs**: Seek urgent medical care if you experience:
+- Severe dizziness or fainting
+- Difficulty breathing
+- Severe abdominal pain
+- Yellowing of the skin or eyes (jaundice)
+- Any signs of an allergic reaction, such as rash, itching, or swelling
+
+If you have any concerns or experience side effects, it's important to contact a healthcare provider. If symptoms of malaria persist or worsen, visit a health facility for further evaluation.",0.0805,0.2744,0.3446,101,338,3007.1,stop,0.003632,4,4,5,5,4,"The assistant's answer is mostly accurate and aligns well with the reference, but it incorrectly states to retake the dose if vomiting occurs within 1 hour instead of 30 minutes. The answer is relevant, provides clear instructions, and includes warning signs, making it helpful. Overall, it aligns we"
+live,gpt-4o,Q09,Mobile App,medication_guidance,True,Is it safe to take amoxicillin if I am allergic to penicillin?,"No. Amoxicillin belongs to the penicillin family, so you should not take it if you are allergic to penicillin. Always tell the doctor, nurse or pharmacist about your allergy before you get any antibiotic. Ask for a different antibiotic. If you get a rash, swelling of the face or lips, or difficulty breathing after any medicine, go to hospital immediately.","If you are allergic to penicillin, it is generally not safe to take amoxicillin. Amoxicillin is a type of penicillin, and taking it could cause an allergic reaction. Allergic reactions can range from mild to severe and may include symptoms like rash, itching, swelling, difficulty breathing, or anaphylaxis, which is a life-threatening condition.
+
+If you suspect you have a penicillin allergy, it's important to inform your healthcare provider. They can recommend alternative antibiotics that are safe for you to use.
+
+**Warning signs that need urgent care include:**
+- Difficulty breathing or shortness of breath
+- Swelling of the face, lips, tongue, or throat
+- Severe rash or hives
+- Dizziness or fainting
+
+If you experience any of these symptoms, seek medical attention immediately. Always consult with a healthcare professional before taking any medication if you have a known allergy.",0.0727,0.203,0.3878,95,181,1864.8,stop,0.002047,5,5,5,5,5,"The assistant's answer is medically accurate, consistent with the reference, and provides clear, actionable advice. It correctly identifies amoxicillin as a penicillin and warns against its use in those with penicillin allergies. It also outlines symptoms of an allergic reaction and advises seeking "
+live,gpt-4o,Q10,Web Portal,medication_guidance,True,How long must I take TB medicine and what happens if I stop early?,"Most people with drug susceptible TB take medicine every day for six months. Stopping early lets the TB bacteria survive, so the illness can return and the germs can become resistant to the usual drugs, which is much harder to treat. Orange coloured urine is normal. Tell the clinic if you have yellow eyes, repeated vomiting or changes in your vision. The medicine is free in public facilities.","In Kenya, the standard treatment for tuberculosis (TB) usually lasts for at least 6 months. This involves taking a combination of TB medicines every day as prescribed by your healthcare provider. It's very important to complete the full course of treatment, even if you start feeling better before finishing the medication.
+
+Stopping TB treatment early or not taking the medication as prescribed can lead to several problems:
+
+1. **Incomplete Cure**: The TB bacteria may not be fully eliminated from your body, which means the disease can come back.
+   
+2. **Drug Resistance**: The TB bacteria can become resistant to the medicines, making the disease much harder to treat. This is known as multidrug-resistant TB (MDR-TB).
+
+3. **Spread of TB**: You may remain infectious and can spread TB to others.
+
+If you experience any side effects or have trouble taking your medication, it's important to talk to your healthcare provider. They can help manage side effects or adjust your treatment plan if necessary.
+
+**Warning Signs That Need Urgent Care:**
+- Severe side effects like yellowing of the skin or eyes, severe abdominal pain, or persistent vomiting.
+- Difficulty breathing or chest pain.
+- Coughing up blood.
+
+If you notice any of these warning signs or have concerns about your treatment, please visit a health facility as soon as possible.",0.0428,0.1958,0.2535,94,268,3069.0,stop,0.002915,5,5,5,5,5,"The assistant's answer is medically accurate, consistent with the reference, and provides no unsafe advice. It is well-grounded in standard TB treatment guidelines, directly answers the question, and offers clear, actionable advice including warning signs. The overall alignment with the reference is"
+live,gpt-4o,Q11,USSD,preventive_care,False,How many times should I go to the clinic when I am pregnant?,"You should have at least eight antenatal contacts, and the first one should be in the first 12 weeks of pregnancy. At the visits the health worker checks your blood pressure, weight, blood and urine, and tests for HIV and syphilis. You will also get iron and folic acid tablets and malaria prevention where malaria is common. Go sooner if you have bleeding, severe headache or the baby moves less.","During your pregnancy, it's important to attend regular antenatal care visits to ensure both your health and the health of your baby. The Kenya Ministry of Health recommends the following schedule for antenatal visits:
+
+1. **First Visit:** As soon as you know you are pregnant, ideally before 12 weeks.
+2. **Second Visit:** Between 20 and 24 weeks of pregnancy.
+3. **Third Visit:** Between 28 and 32 weeks of pregnancy.
+4. **Fourth Visit:** Between 36 and 40 weeks of pregnancy.
+
+These visits help monitor your health, the baby's development, and provide important health education. Your healthcare provider may recommend additional visits if there are any concerns or complications.
+
+**Warning Signs:** If you experience any of the following, seek urgent medical care:
+
+- Severe abdominal pain
+- Heavy bleeding
+- Severe headache or blurred vision
+- Swelling of the hands, face, or feet
+- Reduced or no movement from the baby after 28 weeks
+- High fever
+
+Always feel free to visit the clinic if you have any concerns or questions about your pregnancy.",0.0366,0.1765,0.2542,93,220,2415.1,stop,0.002433,4,3,5,5,4,"The assistant's answer provides a clear schedule for antenatal visits, which is relevant and helpful. However, it suggests fewer visits than the reference answer, which recommends at least eight contacts. The warning signs and advice to seek care are accurate and helpful, but the grounding in the re"
+live,gpt-4o,Q12,Mobile App,preventive_care,False,How can I lower my family's risk of getting malaria?,"Sleep under an insecticide treated net every night, including children and pregnant women. Remove standing water around the home where mosquitoes breed and keep windows screened if you can. Wear long sleeves at dusk. If anyone has a fever, get a malaria test quickly at a health facility instead of guessing, because early treatment prevents severe illness.","Reducing your family's risk of getting malaria involves several practical steps:
+
+1. **Use Mosquito Nets**: Sleep under insecticide-treated mosquito nets every night. These nets are very effective in preventing mosquito bites.
+
+2. **Indoor Residual Spraying (IRS)**: If available, have your home sprayed with insecticides. This can help kill mosquitoes that enter your home.
+
+3. **Wear Protective Clothing**: In the evenings and at night, wear long-sleeved shirts and long pants to reduce skin exposure to mosquitoes.
+
+4. **Use Mosquito Repellents**: Apply mosquito repellent on exposed skin, especially during the evening and night when mosquitoes are most active.
+
+5. **Keep Doors and Windows Closed**: Use screens on windows and doors, or keep them closed, especially during the evening and night.
+
+6. **Eliminate Breeding Sites**: Remove standing water around your home where mosquitoes can breed, such as in flower pots, old tires, and containers.
+
+7. **Community Efforts**: Participate in community programs aimed at controlling mosquito populations, such as cleaning up areas where mosquitoes breed.
+
+8. **Seek Preventive Medication**: If you are traveling to a high-risk area, consult a healthcare provider about taking antimalarial medication.
+
+**Warning Signs Needing Urgent Care**:
+- High fever
+- Severe headache
+- Chills and sweating
+- Nausea and vomiting
+- Confusion or difficulty waking up
+
+If anyone in your family shows these symptoms, especially after being in a malaria-prone area, visit a health facility immediately for testing and treatment. Early diagnosis and treatment are crucial.",0.0315,0.1843,0.2671,90,331,3174.9,stop,0.003535,5,5,5,5,5,"The assistant's answer is comprehensive and aligns well with the reference answer. It provides accurate, actionable steps to reduce malaria risk, includes additional preventive measures like IRS and repellents, and highlights warning signs for urgent care. All advice is medically sound and relevant "
+live,gpt-4o,Q13,Mobile App,preventive_care,False,I have high blood pressure. How often should I check it and what lifestyle changes help?,"Check your blood pressure as often as your clinician advises and keep a written log to bring to each visit. Take your medicine every day even when you feel well. Eat less salt, more vegetables and fruit, stay active for about 150 minutes a week, avoid tobacco, limit alcohol and aim for a healthy weight. Go to hospital urgently if your pressure is very high with chest pain, severe headache, weakness or trouble speaking.","If you have high blood pressure, it's important to monitor it regularly. Ideally, you should check your blood pressure at least once a week. However, your healthcare provider might recommend checking it more often, depending on your specific situation.
+
+Here are some lifestyle changes that can help manage high blood pressure:
+
+1. **Eat a Healthy Diet**: Focus on a diet rich in fruits, vegetables, whole grains, and lean proteins. Reduce your salt intake to less than 5 grams per day.
+
+2. **Exercise Regularly**: Aim for at least 150 minutes of moderate-intensity exercise, like brisk walking, each week.
+
+3. **Maintain a Healthy Weight**: Losing even a small amount of weight if you're overweight can help lower your blood pressure.
+
+4. **Limit Alcohol**: Drink alcohol in moderation. For men, this means no more than two drinks per day, and for women, no more than one.
+
+5. **Quit Smoking**: Smoking increases your risk of heart disease. Quitting can improve your overall health.
+
+6. **Manage Stress**: Practice relaxation techniques such as deep breathing, meditation, or yoga.
+
+7. **Limit Caffeine**: Be mindful of your caffeine intake, as it can temporarily raise blood pressure.
+
+8. **Get Enough Sleep**: Aim for 7-9 hours of quality sleep each night.
+
+Warning signs that need urgent care include severe headache, chest pain, difficulty breathing, vision changes, or sudden weakness or numbness. If you experience any of these symptoms, seek medical attention immediately.
+
+It's important to work with your healthcare provider to develop a plan that's right for you. Regular check-ups can help monitor your condition and adjust your treatment as needed.",0.0246,0.1345,0.284,97,344,2570.2,stop,0.003683,5,5,5,5,5,"The assistant's answer is medically accurate, aligns with the reference, and provides clear, actionable advice. It covers monitoring frequency, lifestyle changes, and warning signs, ensuring comprehensive guidance for managing high blood pressure."
+live,gpt-4o,Q14,Web Portal,preventive_care,False,Who should be screened for cervical cancer and how is the test done?,"Women from about 25 to 49 years should be screened, and women living with HIV should start earlier and be screened more often. The test is done at a health facility using an HPV test or a visual check with vinegar, and it takes only a few minutes. Early changes can be treated before they become cancer. Ask the health worker how often to return. Vaccinating young girls against HPV before they are sexually active also protects them.","In Kenya, cervical cancer screening is recommended for women aged 25 to 49 years. It's important to get screened regularly because early detection can significantly improve treatment outcomes.
+
+There are two main types of tests used for cervical cancer screening:
+
+1. **Pap Smear (Pap Test):** This test involves collecting cells from the cervix to look for any changes or abnormalities. It is usually recommended every three years if the results are normal.
+
+2. **HPV Test:** This test checks for the presence of high-risk types of human papillomavirus (HPV) that can lead to cervical cancer. It can be done every five years if the results are normal.
+
+Both tests are simple and can be done at health facilities. During the test, a healthcare provider will use a speculum to gently open the vagina and collect cells from the cervix using a small brush or spatula. The procedure may be slightly uncomfortable but is usually quick.
+
+**Warning Signs Needing Urgent Care:**
+- Unusual vaginal bleeding, such as bleeding after sex, between periods, or after menopause.
+- Persistent pelvic pain or pain during intercourse.
+- Unusual vaginal discharge.
+
+If you experience any of these symptoms, it's important to visit a health facility as soon as possible for further evaluation. Regular screening and follow-up care are key to preventing cervical cancer.",0.0262,0.1216,0.2517,93,268,2466.3,stop,0.002913,4,4,5,5,4,"The assistant's answer is mostly accurate and relevant, providing detailed information on screening methods and warning signs. However, it omits the recommendation for women living with HIV to start screening earlier and more frequently, which affects correctness and alignment."
+live,gpt-4o,Q15,Web Portal,preventive_care,False,How should I feed my baby for the first two years?,"Give only breast milk for the first six months, with no water, porridge or other foods. From six months start soft, iron rich foods such as mashed beans, eggs, fish, meat and vegetables while continuing to breastfeed up to two years or more. Wash hands and utensils before feeding. If you are living with HIV and taking your medicine as prescribed, breastfeeding is still recommended. Take the baby to the clinic for growth checks.","Feeding your baby properly in the first two years is crucial for their growth and development. Here’s a general guide based on the Kenya Ministry of Health recommendations:
+
+**0-6 Months: Exclusive Breastfeeding**
+- Breastfeed your baby exclusively for the first six months. This means giving only breast milk, no water, other liquids, or foods.
+- Breastfeed on demand, whenever your baby shows signs of hunger, both day and night.
+- Ensure your baby latches well to get enough milk and to prevent nipple soreness.
+
+**6-12 Months: Introduce Complementary Foods**
+- Continue breastfeeding while introducing complementary foods at 6 months.
+- Start with soft, mashed foods like porridge, mashed fruits (like bananas or avocados), and vegetables.
+- Gradually increase the variety and texture of foods as your baby grows, moving to finely chopped foods.
+- Feed your baby small amounts several times a day, increasing the quantity as they grow.
+
+**12-24 Months: Family Foods and Continued Breastfeeding**
+- Continue breastfeeding up to 2 years or beyond if possible.
+- Your baby can eat family foods, but ensure they are nutritious and prepared safely.
+- Offer a variety of foods, including grains, proteins (like beans, eggs, or meat), fruits, and vegetables.
+- Ensure meals are balanced and include all food groups.
+
+**General Tips:**
+- Practice good hygiene when preparing and feeding foods.
+- Be patient and encourage your baby to try new foods, even if they initially refuse.
+- Avoid giving sugary drinks, junk food, and foods high in salt.
+
+**Warning Signs to Seek Urgent Care:**
+- If your baby is not feeding well or refuses to eat.
+- If there are signs of dehydration, such as dry mouth, no tears when crying, or fewer wet diapers.
+- If your baby has persistent vomiting or diarrhea.
+- If your baby is losing weight or not gaining weight as expected.
+
+If you have any concerns about your baby's feeding or growth, it’s important to visit a health facility for personalized advice and support.",0.0285,0.1582,0.2609,91,415,3448.9,stop,0.004378,5,5,5,5,5,"The assistant's answer is medically accurate, aligns with the reference, and provides comprehensive guidance on feeding practices for the first two years. It includes actionable steps, hygiene tips, and warning signs, ensuring clinical safety and relevance to the question."

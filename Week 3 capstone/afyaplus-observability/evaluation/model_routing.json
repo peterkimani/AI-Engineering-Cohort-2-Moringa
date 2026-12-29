@@ -1,0 +1,33 @@
+{
+  "run_mode": "live",
+  "model_cost_order": [
+    "gpt-4o-mini",
+    "gpt-4o"
+  ],
+  "features": {
+    "symptom_triage": {
+      "model": "gpt-4o",
+      "status": "needs_human_review",
+      "gate_results": {
+        "gpt-4o-mini": "FAIL",
+        "gpt-4o": "FAIL"
+      }
+    },
+    "medication_guidance": {
+      "model": "gpt-4o-mini",
+      "status": "gates_cleared",
+      "gate_results": {
+        "gpt-4o-mini": "PASS",
+        "gpt-4o": "PASS"
+      }
+    },
+    "preventive_care": {
+      "model": "gpt-4o",
+      "status": "needs_human_review",
+      "gate_results": {
+        "gpt-4o-mini": "FAIL",
+        "gpt-4o": "FAIL"
+      }
+    }
+  }
+}

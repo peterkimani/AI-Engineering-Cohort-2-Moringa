@@ -1,0 +1,34 @@
+# requirements.txt
+# Libraries for fine_tune.py (QLoRA on Llama 3.1 8B Instruct).
+#
+# Install on the Vast instance with:
+#     pip install -r requirements.txt
+#
+# torch is deliberately NOT listed. The PyTorch (Vast) template already ships
+# a CUDA build that matches the GPU driver, and reinstalling it here could
+# replace that build with one that does not.
+#
+# transformers must be 4.43 or newer for Llama 3.1: older versions fail on
+# its rope_scaling config with a ValueError. trl, peft and bitsandbytes are
+# pinned to releases from the same period so they agree with it.
+# This combination has not been run end to end, so do a short test first.
+
+transformers==4.44.2
+trl==0.9.6
+peft==0.12.0
+# Not pinned to 0.43.x: that release imports triton.ops, which newer triton
+# builds removed, and it has no binary for recent CUDA versions. Newer
+# releases fix both.
+bitsandbytes>=0.45.0
+accelerate==0.33.0
+datasets==2.21.0
+
+# The template ships a recent pyarrow that refuses to import with NumPy 1.x,
+# but the pins above pull NumPy back to 1.26. Pinning pyarrow to 17, which
+# supports both NumPy 1.x and 2.x, keeps the two compatible.
+numpy<2
+pyarrow==17.0.0
+
+# trl 0.9.6 imports rich in its trainer utilities but does not list it as a
+# dependency, so pip never installs it and SFTTrainer fails to import.
+rich

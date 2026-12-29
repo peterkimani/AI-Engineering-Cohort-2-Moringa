@@ -1,0 +1,24 @@
+{
+  "run_mode": "live",
+  "first_drift_overall": {
+    "timestamp": "2026-12-29T11:44:14+00:00",
+    "alert_type": "data_drift",
+    "severity": "critical",
+    "month": "Month 2",
+    "column": "latency_ms",
+    "first_detected": true,
+    "drift_score": 0.7906,
+    "threshold": 0.1,
+    "stattest": "normalised wasserstein distance",
+    "baseline_mean": 3961.957,
+    "current_mean": 4931.5472,
+    "pct_change_vs_baseline": 24.5,
+    "run_mode": "live",
+    "report": "drift/reports/month_2_drift_report.html"
+  },
+  "first_drift_by_column": {
+    "latency_ms": "Month 2",
+    "rouge_l": "Month 3",
+    "input_tokens": "Month 3"
+  }
+}

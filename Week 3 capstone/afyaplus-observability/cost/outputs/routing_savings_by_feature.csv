@@ -1,0 +1,4 @@
+feature,routed_model,routing_status,cost_all_gpt4o,cost_canary,cost_gated,saving_vs_all_gpt4o,saving_vs_canary
+symptom_triage,gpt-4o,needs_human_review,387.54,112.49,387.54,0.0,-275.05
+medication_guidance,gpt-4o-mini,gates_cleared,271.19,78.94,14.85,256.34,64.08
+preventive_care,gpt-4o,needs_human_review,295.74,88.1,295.74,0.0,-207.64

@@ -1,0 +1,7 @@
+feature,model,requests,cost_usd,share_of_spend
+medication_guidance,gpt-4o,26186.85,67.8,0.24
+medication_guidance,gpt-4o-mini,78560.55,11.14,0.04
+preventive_care,gpt-4o,21822.38,73.93,0.26
+preventive_care,gpt-4o-mini,65467.12,14.16,0.05
+symptom_triage,gpt-4o,39280.28,96.88,0.35
+symptom_triage,gpt-4o-mini,117840.82,15.6,0.06

@@ -1,0 +1,7 @@
+run_mode,model,feature,bleu,rouge_l,token_f1,judge_correctness,judge_groundedness,judge_relevance,judge_helpfulness,judge_overall_alignment,mean_input_tokens,mean_output_tokens,mean_latency_ms,mean_cost_usd
+live,gpt-4o-mini,symptom_triage,0.0371,0.1685,0.3204,4.4,4.4,5.0,4.8,4.4,100.2,195.6,3896.96,0.0001
+live,gpt-4o-mini,medication_guidance,0.0667,0.2142,0.3285,4.8,4.8,5.0,5.0,4.8,95.6,212.4,3608.08,0.0001
+live,gpt-4o-mini,preventive_care,0.0324,0.1525,0.2762,4.2,4.2,4.8,4.8,4.2,92.8,337.4,5095.86,0.0002
+live,gpt-4o,symptom_triage,0.0332,0.1791,0.334,4.6,4.6,5.0,5.0,4.6,100.2,221.6,2573.74,0.0025
+live,gpt-4o,medication_guidance,0.073,0.2341,0.3395,4.8,4.8,5.0,5.0,4.8,95.6,235.0,2511.88,0.0026
+live,gpt-4o,preventive_care,0.0295,0.155,0.2636,4.6,4.4,5.0,5.0,4.6,92.8,315.6,2815.08,0.0034

@@ -1,0 +1,7 @@
+model,prompt_config,input_tokens,output_tokens,cost_per_request_usd,cost_per_1000_requests_usd,cost_ratio_vs_mini
+gpt-4o-mini,concise,60.2,136.7,9.1e-05,0.091,1.0
+gpt-4o-mini,standard,96.2,248.5,0.000164,0.164,1.0
+gpt-4o-mini,detailed,157.2,422.4,0.000277,0.277,1.0
+gpt-4o,concise,60.2,141.6,0.001566,1.566,17.2
+gpt-4o,standard,96.2,257.4,0.002814,2.814,17.2
+gpt-4o,detailed,157.2,437.6,0.004769,4.769,17.2

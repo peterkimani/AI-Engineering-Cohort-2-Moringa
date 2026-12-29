@@ -1,0 +1,16 @@
+{
+  "run_mode": "live",
+  "as_of_day": 18,
+  "days_in_month": 30,
+  "today_spend_usd": 9.87,
+  "daily_cap_usd": 10.0,
+  "mtd_spend_usd": 168.1,
+  "monthly_cap_usd": 275.0,
+  "forecast_month_end_usd": 280.17,
+  "days_until_cap_at_current_rate": 11.4,
+  "alert_level": "critical",
+  "spend_by_model_mtd": {
+    "gpt-4o-mini": 24.6,
+    "gpt-4o": 143.5
+  }
+}

@@ -1,0 +1,4 @@
+baseline_mean_rouge_l,month,requests,mean_rouge_l,mean_latency_ms,mean_input_tokens,rouge_l_drift_score,rouge_l_drifted,latency_ms_drift_score,latency_ms_drifted,input_tokens_drift_score,input_tokens_drifted,drifted_columns
+0.1811,Month 1,3000,0.1817,3906.5,92.2,0.0311,False,0.0497,False,0.0597,False,0
+0.1811,Month 2,3000,0.18,4931.5,92.7,0.0553,False,0.7906,True,0.036,False,1
+0.1811,Month 3,3000,0.1625,5712.2,135.6,0.8615,True,1.427,True,2.0526,True,3

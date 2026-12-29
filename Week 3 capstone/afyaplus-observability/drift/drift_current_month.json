@@ -1,0 +1,34 @@
+{
+  "month": "Month 3",
+  "run_mode": "live",
+  "drifted_share": 1.0,
+  "columns": [
+    {
+      "column": "rouge_l",
+      "stattest": "normalised wasserstein distance",
+      "drift_score": 0.8615,
+      "threshold": 0.1,
+      "drift_detected": true,
+      "baseline_mean": 0.1811,
+      "current_mean": 0.1625
+    },
+    {
+      "column": "latency_ms",
+      "stattest": "normalised wasserstein distance",
+      "drift_score": 1.427,
+      "threshold": 0.1,
+      "drift_detected": true,
+      "baseline_mean": 3961.957,
+      "current_mean": 5712.2448
+    },
+    {
+      "column": "input_tokens",
+      "stattest": "normalised wasserstein distance",
+      "drift_score": 2.0526,
+      "threshold": 0.1,
+      "drift_detected": true,
+      "baseline_mean": 93.3863,
+      "current_mean": 135.641
+    }
+  ]
+}

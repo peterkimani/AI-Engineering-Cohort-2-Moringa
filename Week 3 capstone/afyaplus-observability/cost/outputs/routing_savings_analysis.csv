@@ -1,0 +1,5 @@
+scenario,projected_30d_cost_usd,saving_vs_all_gpt4o_usd,saving_vs_all_gpt4o_pct,saving_vs_canary_usd,saving_vs_canary_pct
+A_all_gpt-4o,954.47,0.0,0.0,-674.95,-241.5
+B_canary_75_25,279.52,674.95,70.7,0.0,0.0
+C_quality_gated_routing,698.13,256.34,26.9,-418.61,-149.8
+D_all_gpt-4o-mini_if_revalidated,54.54,899.93,94.3,224.98,80.5

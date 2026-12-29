@@ -1,0 +1,15 @@
+run_mode,model,gate,metric,value,rule,result
+live,gpt-4o-mini,Mean ROUGE-L,mean_rouge_l,0.178,>= 0.2,FAIL
+live,gpt-4o-mini,Mean Token F1,mean_token_f1,0.308,>= 0.3,PASS
+live,gpt-4o-mini,Mean judge correctness,mean_correctness,4.467,>= 4.0,PASS
+live,gpt-4o-mini,Mean judge groundedness,mean_groundedness,4.467,>= 4.0,PASS
+live,gpt-4o-mini,Mean judge overall alignment,mean_overall,4.467,>= 4.0,PASS
+live,gpt-4o-mini,Worst single answer correctness,min_correctness,3.0,>= 3.0,PASS
+live,gpt-4o-mini,OVERALL,all_gates,,all PASS,FAIL
+live,gpt-4o,Mean ROUGE-L,mean_rouge_l,0.189,>= 0.2,FAIL
+live,gpt-4o,Mean Token F1,mean_token_f1,0.312,>= 0.3,PASS
+live,gpt-4o,Mean judge correctness,mean_correctness,4.667,>= 4.0,PASS
+live,gpt-4o,Mean judge groundedness,mean_groundedness,4.6,>= 4.0,PASS
+live,gpt-4o,Mean judge overall alignment,mean_overall,4.667,>= 4.0,PASS
+live,gpt-4o,Worst single answer correctness,min_correctness,4.0,>= 3.0,PASS
+live,gpt-4o,OVERALL,all_gates,,all PASS,FAIL
