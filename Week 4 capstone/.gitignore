@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Model weights (too large for GitHub). Evidence files are copied into reports/.
+election-integrity-llama-adapter/
+election-integrity-llama-merged/
+*.safetensors
+*.bin
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Notebooks and editors
+.ipynb_checkpoints/
+.vscode/

@@ -1,0 +1,38 @@
+{
+  "base_model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "smoke_test": false,
+  "train_seconds": 89.0,
+  "train_hours": 0.025,
+  "python": "3.12.16",
+  "torch": "2.14.1+cu132",
+  "transformers": "4.44.2",
+  "trl": "0.9.6",
+  "peft": "0.12.0",
+  "hyperparameters": {
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "epochs": 3,
+    "batch_size": 4,
+    "grad_accum": 4,
+    "effective_batch": 16,
+    "learning_rate": 0.0002,
+    "scheduler": "cosine",
+    "warmup_ratio": 0.1,
+    "optimizer": "paged_adamw_8bit",
+    "max_seq_len": 512,
+    "seed": 42
+  },
+  "best_checkpoint": "/workspace/election-integrity-llama-adapter/checkpoint-30",
+  "best_eval_loss": 1.3769532442092896
+}

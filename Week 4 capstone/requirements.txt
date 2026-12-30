@@ -1,0 +1,21 @@
+# PyTorch and CUDA come from the Vast image (pytorch/pytorch or the Vast PyTorch template).
+# This set worked together on Vast in November 2026. The pins must move together:
+# Llama 3.1 needs transformers >= 4.43, and trl 0.9.6 matches transformers 4.44.
+transformers==4.44.2
+trl==0.9.6
+peft==0.12.0
+accelerate==0.33.0
+datasets==2.21.0
+bitsandbytes>=0.45.0          # 0.43.3 failed on triton.ops
+# trl 0.9.6 imports rich but does not declare it as a dependency
+rich
+# NumPy 2 broke the stack twice; keep these below the NumPy 2 releases
+numpy<2
+scipy<1.15
+pyarrow==17.0.0
+
+# Evaluation and reporting
+rouge-score==0.1.2
+openai>=1.40
+matplotlib==3.9.2
+python-dotenv
