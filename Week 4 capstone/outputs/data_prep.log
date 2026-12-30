@@ -1,0 +1,19 @@
+VALIDATION REPORT
+Input file        : data/curated_dataset.jsonl
+Examples          : 200
+Errors            : 0
+Warnings          : 0
+Token method      : Llama 3.1 chat template tokenizer
+Tokens min/median/max : 218 / 246 / 280
+Allowed range     : 64-512
+Split train/val/test : 160/20/20 (80%/10%/10%)
+Category counts (total / train / val / test):
+  process        40     32     4     4
+  legal          40     32     4     4
+  verification   35     28     4     3
+  tactics        30     24     3     3
+  reporting      20     16     2     2
+  workflow       10      8     1     1
+  boundary       25     20     2     3
+Test questions with Jaccard >= 0.6 to a train question: 0
+Wrote data/train.jsonl, data/val.jsonl, data/test.jsonl

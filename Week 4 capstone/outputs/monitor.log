@@ -1,0 +1,4 @@
+Reading /workspace/election-integrity-llama-adapter/trainer_state.json
+Verdict: HEALTHY
+Validation loss fell 23.1% (1.7906 to 1.3770) and ended within 0.0% of its minimum.
+Wrote /workspace/reports/loss_curve.png and /workspace/reports/loss_diagnosis.md
